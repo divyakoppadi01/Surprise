@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Father's Day Nanna ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div id="loader">
+    <div class="pulse-heart">❤️</div>
+    <h2>Loading Your Surprise...</h2>
+</div>
+
+<!-- START SCREEN -->
+
+<div id="startScreen">
+
+    <button id="startBtn">
+        🎁 Open My Surprise ❤️
+    </button>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div id="mainContent">
+
+    <!-- MUSIC -->
+
+    <audio id="music">
+        <source src="song.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <img src="dad.jpeg" alt="Dad" class="dad-photo">
+
+        <h1 class="main-title">
+            Happy Father's Day Nanna ❤️
+        </h1>
+
+        <p class="subtitle">
+            To The Best Dad In The World
+        </p>
+
+        <h2 class="glow">
+            ❤️ Best Dad Ever ❤️
+        </h2>
+
+        <button class="message-btn" onclick="showMessage()">
+            Read My Message 💌
+        </button>
+
+    </section>
+
+    <!-- MESSAGE -->
+
+    <div id="messageBox" class="message-box">
+
+        <h2>💌 Dear Nanna</h2>
+
+        <p id="letterText"></p>
+
+    </div>
+
+    <!-- MEMORIES -->
+
+    <section class="gallery">
+
+        <h2>Our Memories ❤️</h2>
+
+        <div class="gallery-grid">
+
+            <img src="photo1.jpeg" alt="Memory 1">
+            <img src="photo2.jpeg" alt="Memory 2">
+            <img src="photo3.jpeg" alt="Memory 3">
+            <img src="photo4.jpeg" alt="Memory 4">
+            <img src="photo5.jpeg" alt="Memory 5">
+            <img src="photo6.jpeg" alt="Memory 6">
+            <img src="photo7.jpeg" alt="Memory 7">
+            <img src="photo8.jpeg" alt="Memory 8">
+
+        </div>
+
+    </section>
+
+    <!-- FINAL SECTION -->
+
+    <section class="final-section" id="finalSection">
+
+        <h1>
+            ❤️ Thank You Nanna ❤️
+        </h1>
+
+        <p>
+            We Love You Forever
+        </p>
+
+        <h3>
+            — Your Loving Daughter & Son
+        </h3>
+
+        <div class="balloons">
+            🎈 🎈 🎈 🎈 🎈
+        </div>
+
+    </section>
+
+</div>
+
+<!-- PHOTO POPUP -->
+
+<div id="popup">
+
+    <span id="closePopup">&times;</span>
+
+    <img id="popupImg" src="" alt="Popup Image">
+
+</div>
+
+<!-- CONFETTI CONTAINER -->
+
+<div id="confettiContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
